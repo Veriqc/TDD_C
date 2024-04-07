@@ -1,12 +1,12 @@
 #include "QuantumComputation.hpp"
-#include "Cir_import.h"
+#include "dd/Cir_tn.hpp"
 #include "dd/Export.hpp"
 #include <filesystem>
 #include <iostream>
 #include <string>
 
 using namespace dd;
-TDD makezero(int n, dd::Package<>* ddpackage) {
+TDD makezero(int n, std::shared_ptr<Package<>>& ddpackage) {
     TensorNetwork tn;
     for(int i=0; i < n; i++){
         xt::xarray<dd::ComplexValue> zero = {complex_one,complex_zero};
@@ -15,7 +15,7 @@ TDD makezero(int n, dd::Package<>* ddpackage) {
     }
     return tn.cont(ddpackage);
 }
-TDD cont(dd::TensorNetwork* tn,dd::Package<>* ddpackage, int n,bool simulate = true,bool release = true) {
+TDD cont(dd::TensorNetwork* tn,std::shared_ptr<Package<>>& ddpackage, int n,bool simulate = true,bool release = true) {
     if (!ddpackage) {
         throw std::runtime_error("ddpackage is null");
     }
@@ -62,7 +62,7 @@ int main(int argc, char *argv[]) {
     }
 
 
-    std::string path = std::string(PROJECT_SOURCE_DIR)+"/Benchmarks/"+argv[1]+"/";
+    std::string path = std::string(PROJECT_SOURCE_DIR)+"/Benchmark/"+argv[1]+"/";
     std::string file_name = argv[2]+std::string("time") + ".qasm";
 	std::cout << path+file_name << std::endl;
     
@@ -78,7 +78,7 @@ int main(int argc, char *argv[]) {
     auto ddPack = std::make_shared<dd::Package<>>(3*QC->getNqubits());
     auto tn = cir_2_tn(QC,ddPack);
 
-	dd::TDD tdd = cont(&tn,ddPack.get(),QC->getNqubits(),simulate);
+	dd::TDD tdd = cont(&tn,ddPack,QC->getNqubits(),simulate);
     
     std::cout<<"final node: " << ddPack->size(tdd.e) <<std::endl;
     return 0;

@@ -11,7 +11,7 @@ set(TEST_SOURCES
     # test_clt.cpp
     # test_io.cpp
     # test_core.cpp
-    test_cls.cpp
+    test_data.cpp
     # Add new test files here
 )
 
