@@ -1,0 +1,40 @@
+/home/gaodc/TDD_C/Benchmark/clifford_s/1time.qasm
+time: 0.374488s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_s/2time.qasm
+time: 0.071578s
+MAX node: 366
+final node: 366
+/home/gaodc/TDD_C/Benchmark/clifford_s/3time.qasm
+time: 0.096299s
+MAX node: 758
+final node: 750
+/home/gaodc/TDD_C/Benchmark/clifford_s/4time.qasm
+time: 0.131941s
+MAX node: 741
+final node: 741
+/home/gaodc/TDD_C/Benchmark/clifford_s/5time.qasm
+time: 0.047656s
+MAX node: 108
+final node: 108
+/home/gaodc/TDD_C/Benchmark/clifford_s/6time.qasm
+time: 0.261079s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_s/7time.qasm
+time: 0.132015s
+MAX node: 514
+final node: 489
+/home/gaodc/TDD_C/Benchmark/clifford_s/8time.qasm
+time: 0.093104s
+MAX node: 604
+final node: 293
+/home/gaodc/TDD_C/Benchmark/clifford_s/9time.qasm
+time: 0.083263s
+MAX node: 627
+final node: 625
+/home/gaodc/TDD_C/Benchmark/clifford_s/10time.qasm
+time: 0.371773s
+MAX node: 1024
+final node: 1024
