@@ -1,5 +1,6 @@
 #include "QuantumComputation.hpp"
 #include "dd/Cir_tn.hpp"
+#include "dd/Export.hpp"
 // #include "gtest/gtest.h"
 #include <filesystem>
 #include <iostream>
@@ -28,5 +29,6 @@ int main(){
     auto ddPack = std::make_shared<dd::Package<>>(QC->getNqubits());
     auto ts = cir_2_tn(QC,ddPack);
     std::cout << ts.infor() << std::endl;
-    ts.cont(ddPack);
+    auto tdd = ts.cont(ddPack);
+    dd::export2Dot(tdd.e, "test");
 }
