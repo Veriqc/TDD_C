@@ -1,0 +1,15 @@
+simulate:1
+Benchmark/combinational/grover/grover_9.qasm
+time: 0.009468s
+MAX node: 16
+final node: 5
+simulate:1
+Benchmark/combinational/grover/grover_19.qasm
+time: 0.024657s
+MAX node: 56
+final node: 10
+simulate:1
+Benchmark/combinational/grover/grover_29.qasm
+time: 0.043628s
+MAX node: 121
+final node: 15

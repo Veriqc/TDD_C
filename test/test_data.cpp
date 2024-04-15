@@ -52,21 +52,20 @@ TDD cont(dd::TensorNetwork* tn,std::shared_ptr<Package<>>& ddpackage, int n,bool
     return res_dd;
 };
 int main(int argc, char *argv[]) {
-    if (argc < 3) {
+    if (argc < 2) {
         std::cerr << "Usage: " << argv[0] << " <number>\n";
         return 1;
     }
     bool simulate = true;
-    if(argc > 3){
+    if(argc > 2){
         simulate = false;
     }
+    std::cout <<"simulate:" << simulate << std::endl;
 
-
-    std::string path = std::string(PROJECT_SOURCE_DIR)+"/Benchmark/"+argv[1]+"/";
-    std::string file_name = argv[2]+std::string("time") + ".qasm";
-	std::cout << path+file_name << std::endl;
+    std::string filename = argv[1];
+	std::cout << filename << std::endl;
     
-    std::ifstream fileStream(path+file_name);
+    std::ifstream fileStream(filename);
     std::stringstream buffer;
     buffer << fileStream.rdbuf();
     std::string fileContent = buffer.str();

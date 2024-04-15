@@ -1,0 +1,70 @@
+simulate:1
+Benchmark/combinational/qft/qft_2.qasm
+time: 0.000898s
+MAX node: 3
+final node: 2
+simulate:1
+Benchmark/combinational/qft/qft_3.qasm
+time: 0.002486s
+MAX node: 4
+final node: 1
+simulate:1
+Benchmark/combinational/qft/qft_4.qasm
+time: 0.002806s
+MAX node: 5
+final node: 2
+simulate:1
+Benchmark/combinational/qft/qft_5.qasm
+time: 0.002964s
+MAX node: 6
+final node: 1
+simulate:1
+Benchmark/combinational/qft/qft_6.qasm
+time: 0.003765s
+MAX node: 7
+final node: 2
+simulate:1
+Benchmark/combinational/qft/qft_7.qasm
+time: 0.005356s
+MAX node: 8
+final node: 1
+simulate:1
+Benchmark/combinational/qft/qft_8.qasm
+time: 0.006472s
+MAX node: 9
+final node: 2
+simulate:1
+Benchmark/combinational/qft/qft_9.qasm
+time: 0.008517s
+MAX node: 10
+final node: 1
+simulate:1
+Benchmark/combinational/qft/qft_10.qasm
+time: 0.010039s
+MAX node: 11
+final node: 2
+simulate:1
+Benchmark/combinational/qft/qft_11.qasm
+time: 0.013748s
+MAX node: 12
+final node: 1
+simulate:1
+Benchmark/combinational/qft/qft_12.qasm
+time: 0.015167s
+MAX node: 13
+final node: 2
+simulate:1
+Benchmark/combinational/qft/qft_13.qasm
+time: 0.018645s
+MAX node: 14
+final node: 1
+simulate:1
+Benchmark/combinational/qft/qft_14.qasm
+time: 0.020823s
+MAX node: 15
+final node: 2
+simulate:1
+Benchmark/combinational/qft/qft_15.qasm
+time: 0.023477s
+MAX node: 16
+final node: 1

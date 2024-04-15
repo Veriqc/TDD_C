@@ -1,0 +1,4000 @@
+/home/gaodc/TDD_C/Benchmark/clifford_t/1time.qasm
+time: 0.185423s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/2time.qasm
+time: 0.1997s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/3time.qasm
+time: 0.107702s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/4time.qasm
+time: 0.180497s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/5time.qasm
+time: 0.194414s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/6time.qasm
+time: 0.166546s
+MAX node: 1024
+final node: 1016
+/home/gaodc/TDD_C/Benchmark/clifford_t/7time.qasm
+time: 0.282195s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/8time.qasm
+time: 0.08195s
+MAX node: 618
+final node: 553
+/home/gaodc/TDD_C/Benchmark/clifford_t/9time.qasm
+time: 0.23359s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/10time.qasm
+time: 0.166912s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/11time.qasm
+time: 0.166614s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/12time.qasm
+time: 0.112382s
+MAX node: 544
+final node: 528
+/home/gaodc/TDD_C/Benchmark/clifford_t/13time.qasm
+time: 0.261385s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/14time.qasm
+time: 0.125006s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/15time.qasm
+time: 0.153921s
+MAX node: 741
+final node: 643
+/home/gaodc/TDD_C/Benchmark/clifford_t/16time.qasm
+time: 0.237454s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/17time.qasm
+time: 0.233766s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/18time.qasm
+time: 0.201061s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/19time.qasm
+time: 0.14893s
+MAX node: 1012
+final node: 1012
+/home/gaodc/TDD_C/Benchmark/clifford_t/20time.qasm
+time: 0.168773s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/21time.qasm
+time: 0.135549s
+MAX node: 1024
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/22time.qasm
+time: 0.126426s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/23time.qasm
+time: 0.189216s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/24time.qasm
+time: 0.25571s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/25time.qasm
+time: 0.13442s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/26time.qasm
+time: 0.241291s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/27time.qasm
+time: 0.163435s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/28time.qasm
+time: 0.128897s
+MAX node: 768
+final node: 668
+/home/gaodc/TDD_C/Benchmark/clifford_t/29time.qasm
+time: 0.180766s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/30time.qasm
+time: 0.141679s
+MAX node: 640
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/31time.qasm
+time: 0.124791s
+MAX node: 1016
+final node: 996
+/home/gaodc/TDD_C/Benchmark/clifford_t/32time.qasm
+time: 0.220925s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/33time.qasm
+time: 0.138099s
+MAX node: 1024
+final node: 1019
+/home/gaodc/TDD_C/Benchmark/clifford_t/34time.qasm
+time: 0.172187s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/35time.qasm
+time: 0.257896s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/36time.qasm
+time: 0.226088s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/37time.qasm
+time: 0.162585s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/38time.qasm
+time: 0.177685s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/39time.qasm
+time: 0.163562s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/40time.qasm
+time: 0.170256s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/41time.qasm
+time: 0.121588s
+MAX node: 1020
+final node: 343
+/home/gaodc/TDD_C/Benchmark/clifford_t/42time.qasm
+time: 0.181941s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/43time.qasm
+time: 0.144997s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/44time.qasm
+time: 0.220966s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/45time.qasm
+time: 0.197892s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/46time.qasm
+time: 0.149797s
+MAX node: 1022
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/47time.qasm
+time: 0.179827s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/48time.qasm
+time: 0.175101s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/49time.qasm
+time: 0.196586s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/50time.qasm
+time: 0.093668s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/51time.qasm
+time: 0.129384s
+MAX node: 1012
+final node: 1001
+/home/gaodc/TDD_C/Benchmark/clifford_t/52time.qasm
+time: 0.163107s
+MAX node: 1024
+final node: 896
+/home/gaodc/TDD_C/Benchmark/clifford_t/53time.qasm
+time: 0.188492s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/54time.qasm
+time: 0.21636s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/55time.qasm
+time: 0.097518s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/56time.qasm
+time: 0.213404s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/57time.qasm
+time: 0.23159s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/58time.qasm
+time: 0.197606s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/59time.qasm
+time: 0.138893s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/60time.qasm
+time: 0.199057s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/61time.qasm
+time: 0.108869s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/62time.qasm
+time: 0.185551s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/63time.qasm
+time: 0.118133s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/64time.qasm
+time: 0.210641s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/65time.qasm
+time: 0.206876s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/66time.qasm
+time: 0.146005s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/67time.qasm
+time: 0.08413s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/68time.qasm
+time: 0.097034s
+MAX node: 528
+final node: 528
+/home/gaodc/TDD_C/Benchmark/clifford_t/69time.qasm
+time: 0.112717s
+MAX node: 574
+final node: 400
+/home/gaodc/TDD_C/Benchmark/clifford_t/70time.qasm
+time: 0.265278s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/71time.qasm
+time: 0.135682s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/72time.qasm
+time: 0.252908s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/73time.qasm
+time: 0.24571s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/74time.qasm
+time: 0.197642s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/75time.qasm
+time: 0.196046s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/76time.qasm
+time: 0.217782s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/77time.qasm
+time: 0.14254s
+MAX node: 717
+final node: 717
+/home/gaodc/TDD_C/Benchmark/clifford_t/78time.qasm
+time: 0.144836s
+MAX node: 1021
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/79time.qasm
+time: 0.167549s
+MAX node: 640
+final node: 630
+/home/gaodc/TDD_C/Benchmark/clifford_t/80time.qasm
+time: 0.217747s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/81time.qasm
+time: 0.150966s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/82time.qasm
+time: 0.167269s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/83time.qasm
+time: 0.169077s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/84time.qasm
+time: 0.234211s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/85time.qasm
+time: 0.157181s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/86time.qasm
+time: 0.164125s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/87time.qasm
+time: 0.186988s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/88time.qasm
+time: 0.140406s
+MAX node: 994
+final node: 994
+/home/gaodc/TDD_C/Benchmark/clifford_t/89time.qasm
+time: 0.098201s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/90time.qasm
+time: 0.199443s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/91time.qasm
+time: 0.189351s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/92time.qasm
+time: 0.253559s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/93time.qasm
+time: 0.193212s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/94time.qasm
+time: 0.123596s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/95time.qasm
+time: 0.129342s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/96time.qasm
+time: 0.174332s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/97time.qasm
+time: 0.204248s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/98time.qasm
+time: 0.121147s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/99time.qasm
+time: 0.149968s
+MAX node: 1024
+final node: 1019
+/home/gaodc/TDD_C/Benchmark/clifford_t/100time.qasm
+time: 0.144199s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/101time.qasm
+time: 0.117922s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/102time.qasm
+time: 0.109083s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/103time.qasm
+time: 0.187685s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/104time.qasm
+time: 0.140251s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/105time.qasm
+time: 0.150823s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/106time.qasm
+time: 0.185962s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/107time.qasm
+time: 0.098972s
+MAX node: 544
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/108time.qasm
+time: 0.23807s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/109time.qasm
+time: 0.197354s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/110time.qasm
+time: 0.155811s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/111time.qasm
+time: 0.15689s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/112time.qasm
+time: 0.117928s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/113time.qasm
+time: 0.24971s
+MAX node: 1023
+final node: 1015
+/home/gaodc/TDD_C/Benchmark/clifford_t/114time.qasm
+time: 0.128407s
+MAX node: 640
+final node: 318
+/home/gaodc/TDD_C/Benchmark/clifford_t/115time.qasm
+time: 0.207241s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/116time.qasm
+time: 0.171491s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/117time.qasm
+time: 0.151854s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/118time.qasm
+time: 0.164478s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/119time.qasm
+time: 0.200956s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/120time.qasm
+time: 0.120946s
+MAX node: 513
+final node: 513
+/home/gaodc/TDD_C/Benchmark/clifford_t/121time.qasm
+time: 0.190189s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/122time.qasm
+time: 0.220242s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/123time.qasm
+time: 0.122645s
+MAX node: 1011
+final node: 1008
+/home/gaodc/TDD_C/Benchmark/clifford_t/124time.qasm
+time: 0.237339s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/125time.qasm
+time: 0.232094s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/126time.qasm
+time: 0.1348s
+MAX node: 1024
+final node: 1016
+/home/gaodc/TDD_C/Benchmark/clifford_t/127time.qasm
+time: 0.133463s
+MAX node: 938
+final node: 392
+/home/gaodc/TDD_C/Benchmark/clifford_t/128time.qasm
+time: 0.148804s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/129time.qasm
+time: 0.174331s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/130time.qasm
+time: 0.138463s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/131time.qasm
+time: 0.147921s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/132time.qasm
+time: 0.239233s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/133time.qasm
+time: 0.183068s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/134time.qasm
+time: 0.157437s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/135time.qasm
+time: 0.218116s
+MAX node: 1022
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/136time.qasm
+time: 0.169077s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/137time.qasm
+time: 0.178351s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/138time.qasm
+time: 0.151797s
+MAX node: 1022
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/139time.qasm
+time: 0.204958s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/140time.qasm
+time: 0.140715s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/141time.qasm
+time: 0.094236s
+MAX node: 528
+final node: 516
+/home/gaodc/TDD_C/Benchmark/clifford_t/142time.qasm
+time: 0.218174s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/143time.qasm
+time: 0.184529s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/144time.qasm
+time: 0.180059s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/145time.qasm
+time: 0.2072s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/146time.qasm
+time: 0.205783s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/147time.qasm
+time: 0.187361s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/148time.qasm
+time: 0.197918s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/149time.qasm
+time: 0.177907s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/150time.qasm
+time: 0.117642s
+MAX node: 1020
+final node: 970
+/home/gaodc/TDD_C/Benchmark/clifford_t/151time.qasm
+time: 0.195377s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/152time.qasm
+time: 0.127582s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/153time.qasm
+time: 0.217639s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/154time.qasm
+time: 0.118049s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/155time.qasm
+time: 0.119439s
+MAX node: 1022
+final node: 881
+/home/gaodc/TDD_C/Benchmark/clifford_t/156time.qasm
+time: 0.138791s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/157time.qasm
+time: 0.210062s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/158time.qasm
+time: 0.133619s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/159time.qasm
+time: 0.227339s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/160time.qasm
+time: 0.174205s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/161time.qasm
+time: 0.215528s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/162time.qasm
+time: 0.17576s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/163time.qasm
+time: 0.158094s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/164time.qasm
+time: 0.131794s
+MAX node: 544
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/165time.qasm
+time: 0.19911s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/166time.qasm
+time: 0.134651s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/167time.qasm
+time: 0.090813s
+MAX node: 720
+final node: 490
+/home/gaodc/TDD_C/Benchmark/clifford_t/168time.qasm
+time: 0.154664s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/169time.qasm
+time: 0.214842s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/170time.qasm
+time: 0.162243s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/171time.qasm
+time: 0.124417s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/172time.qasm
+time: 0.150578s
+MAX node: 832
+final node: 832
+/home/gaodc/TDD_C/Benchmark/clifford_t/173time.qasm
+time: 0.149419s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/174time.qasm
+time: 0.177859s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/175time.qasm
+time: 0.168177s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/176time.qasm
+time: 0.181867s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/177time.qasm
+time: 0.211436s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/178time.qasm
+time: 0.134186s
+MAX node: 1024
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/179time.qasm
+time: 0.199332s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/180time.qasm
+time: 0.266573s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/181time.qasm
+time: 0.179434s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/182time.qasm
+time: 0.183177s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/183time.qasm
+time: 0.189598s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/184time.qasm
+time: 0.17471s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/185time.qasm
+time: 0.174913s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/186time.qasm
+time: 0.199941s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/187time.qasm
+time: 0.147364s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/188time.qasm
+time: 0.176257s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/189time.qasm
+time: 0.187834s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/190time.qasm
+time: 0.203294s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/191time.qasm
+time: 0.112494s
+MAX node: 1021
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/192time.qasm
+time: 0.153932s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/193time.qasm
+time: 0.149871s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/194time.qasm
+time: 0.156472s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/195time.qasm
+time: 0.072551s
+MAX node: 386
+final node: 386
+/home/gaodc/TDD_C/Benchmark/clifford_t/196time.qasm
+time: 0.234106s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/197time.qasm
+time: 0.162911s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/198time.qasm
+time: 0.139605s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/199time.qasm
+time: 0.170035s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/200time.qasm
+time: 0.137054s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/201time.qasm
+time: 0.15799s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/202time.qasm
+time: 0.120387s
+MAX node: 696
+final node: 642
+/home/gaodc/TDD_C/Benchmark/clifford_t/203time.qasm
+time: 0.23517s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/204time.qasm
+time: 0.21149s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/205time.qasm
+time: 0.119621s
+MAX node: 1024
+final node: 968
+/home/gaodc/TDD_C/Benchmark/clifford_t/206time.qasm
+time: 0.146554s
+MAX node: 1024
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/207time.qasm
+time: 0.19868s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/208time.qasm
+time: 0.169265s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/209time.qasm
+time: 0.168274s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/210time.qasm
+time: 0.184508s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/211time.qasm
+time: 0.106463s
+MAX node: 767
+final node: 767
+/home/gaodc/TDD_C/Benchmark/clifford_t/212time.qasm
+time: 0.188605s
+MAX node: 1017
+final node: 1000
+/home/gaodc/TDD_C/Benchmark/clifford_t/213time.qasm
+time: 0.163004s
+MAX node: 1004
+final node: 994
+/home/gaodc/TDD_C/Benchmark/clifford_t/214time.qasm
+time: 0.097822s
+MAX node: 580
+final node: 580
+/home/gaodc/TDD_C/Benchmark/clifford_t/215time.qasm
+time: 0.158459s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/216time.qasm
+time: 0.111938s
+MAX node: 932
+final node: 543
+/home/gaodc/TDD_C/Benchmark/clifford_t/217time.qasm
+time: 0.140276s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/218time.qasm
+time: 0.157358s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/219time.qasm
+time: 0.186473s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/220time.qasm
+time: 0.109058s
+MAX node: 768
+final node: 558
+/home/gaodc/TDD_C/Benchmark/clifford_t/221time.qasm
+time: 0.196734s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/222time.qasm
+time: 0.142983s
+MAX node: 1017
+final node: 892
+/home/gaodc/TDD_C/Benchmark/clifford_t/223time.qasm
+time: 0.176289s
+MAX node: 1024
+final node: 1019
+/home/gaodc/TDD_C/Benchmark/clifford_t/224time.qasm
+time: 0.185316s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/225time.qasm
+time: 0.201846s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/226time.qasm
+time: 0.098447s
+MAX node: 576
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/227time.qasm
+time: 0.158986s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/228time.qasm
+time: 0.195162s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/229time.qasm
+time: 0.155256s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/230time.qasm
+time: 0.145288s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/231time.qasm
+time: 0.165739s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/232time.qasm
+time: 0.110667s
+MAX node: 1024
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/233time.qasm
+time: 0.20703s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/234time.qasm
+time: 0.183061s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/235time.qasm
+time: 0.220295s
+MAX node: 1024
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/236time.qasm
+time: 0.138036s
+MAX node: 1022
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/237time.qasm
+time: 0.211378s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/238time.qasm
+time: 0.202722s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/239time.qasm
+time: 0.162213s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/240time.qasm
+time: 0.117334s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/241time.qasm
+time: 0.245749s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/242time.qasm
+time: 0.13115s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/243time.qasm
+time: 0.250388s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/244time.qasm
+time: 0.142687s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/245time.qasm
+time: 0.192168s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/246time.qasm
+time: 0.259431s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/247time.qasm
+time: 0.200773s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/248time.qasm
+time: 0.197138s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/249time.qasm
+time: 0.116414s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/250time.qasm
+time: 0.147984s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/251time.qasm
+time: 0.23765s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/252time.qasm
+time: 0.186944s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/253time.qasm
+time: 0.078998s
+MAX node: 386
+final node: 386
+/home/gaodc/TDD_C/Benchmark/clifford_t/254time.qasm
+time: 0.144899s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/255time.qasm
+time: 0.155939s
+MAX node: 1020
+final node: 1013
+/home/gaodc/TDD_C/Benchmark/clifford_t/256time.qasm
+time: 0.251469s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/257time.qasm
+time: 0.163408s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/258time.qasm
+time: 0.131512s
+MAX node: 768
+final node: 512
+/home/gaodc/TDD_C/Benchmark/clifford_t/259time.qasm
+time: 0.153643s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/260time.qasm
+time: 0.108164s
+MAX node: 544
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/261time.qasm
+time: 0.148088s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/262time.qasm
+time: 0.147266s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/263time.qasm
+time: 0.176154s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/264time.qasm
+time: 0.198512s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/265time.qasm
+time: 0.166064s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/266time.qasm
+time: 0.103412s
+MAX node: 736
+final node: 736
+/home/gaodc/TDD_C/Benchmark/clifford_t/267time.qasm
+time: 0.17019s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/268time.qasm
+time: 0.15929s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/269time.qasm
+time: 0.160479s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/270time.qasm
+time: 0.150987s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/271time.qasm
+time: 0.178371s
+MAX node: 1020
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/272time.qasm
+time: 0.214645s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/273time.qasm
+time: 0.152397s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/274time.qasm
+time: 0.190561s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/275time.qasm
+time: 0.155178s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/276time.qasm
+time: 0.247861s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/277time.qasm
+time: 0.249423s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/278time.qasm
+time: 0.18535s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/279time.qasm
+time: 0.180346s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/280time.qasm
+time: 0.211403s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/281time.qasm
+time: 0.233845s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/282time.qasm
+time: 0.217841s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/283time.qasm
+time: 0.191294s
+MAX node: 1024
+final node: 928
+/home/gaodc/TDD_C/Benchmark/clifford_t/284time.qasm
+time: 0.18828s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/285time.qasm
+time: 0.19426s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/286time.qasm
+time: 0.169151s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/287time.qasm
+time: 0.154871s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/288time.qasm
+time: 0.168897s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/289time.qasm
+time: 0.135198s
+MAX node: 1023
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/290time.qasm
+time: 0.217999s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/291time.qasm
+time: 0.236746s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/292time.qasm
+time: 0.2401s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/293time.qasm
+time: 0.09545s
+MAX node: 877
+final node: 873
+/home/gaodc/TDD_C/Benchmark/clifford_t/294time.qasm
+time: 0.13212s
+MAX node: 634
+final node: 504
+/home/gaodc/TDD_C/Benchmark/clifford_t/295time.qasm
+time: 0.249401s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/296time.qasm
+time: 0.127782s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/297time.qasm
+time: 0.133514s
+MAX node: 768
+final node: 766
+/home/gaodc/TDD_C/Benchmark/clifford_t/298time.qasm
+time: 0.180848s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/299time.qasm
+time: 0.144979s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/300time.qasm
+time: 0.207745s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/301time.qasm
+time: 0.249781s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/302time.qasm
+time: 0.09911s
+MAX node: 726
+final node: 726
+/home/gaodc/TDD_C/Benchmark/clifford_t/303time.qasm
+time: 0.134613s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/304time.qasm
+time: 0.147674s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/305time.qasm
+time: 0.163709s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/306time.qasm
+time: 0.190538s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/307time.qasm
+time: 0.16474s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/308time.qasm
+time: 0.123477s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/309time.qasm
+time: 0.178835s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/310time.qasm
+time: 0.174795s
+MAX node: 1024
+final node: 1014
+/home/gaodc/TDD_C/Benchmark/clifford_t/311time.qasm
+time: 0.210008s
+MAX node: 1024
+final node: 1019
+/home/gaodc/TDD_C/Benchmark/clifford_t/312time.qasm
+time: 0.323825s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/313time.qasm
+time: 0.133171s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/314time.qasm
+time: 0.137238s
+MAX node: 1024
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/315time.qasm
+time: 0.186258s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/316time.qasm
+time: 0.214169s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/317time.qasm
+time: 0.19223s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/318time.qasm
+time: 0.177848s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/319time.qasm
+time: 0.116661s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/320time.qasm
+time: 0.136417s
+MAX node: 1024
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/321time.qasm
+time: 0.137307s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/322time.qasm
+time: 0.241815s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/323time.qasm
+time: 0.22619s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/324time.qasm
+time: 0.163783s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/325time.qasm
+time: 0.219069s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/326time.qasm
+time: 0.214462s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/327time.qasm
+time: 0.148782s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/328time.qasm
+time: 0.194538s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/329time.qasm
+time: 0.268031s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/330time.qasm
+time: 0.187688s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/331time.qasm
+time: 0.270383s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/332time.qasm
+time: 0.292598s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/333time.qasm
+time: 0.308322s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/334time.qasm
+time: 0.169016s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/335time.qasm
+time: 0.12478s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/336time.qasm
+time: 0.093538s
+MAX node: 448
+final node: 384
+/home/gaodc/TDD_C/Benchmark/clifford_t/337time.qasm
+time: 0.14651s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/338time.qasm
+time: 0.118027s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/339time.qasm
+time: 0.120494s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/340time.qasm
+time: 0.109163s
+MAX node: 512
+final node: 470
+/home/gaodc/TDD_C/Benchmark/clifford_t/341time.qasm
+time: 0.164991s
+MAX node: 1024
+final node: 864
+/home/gaodc/TDD_C/Benchmark/clifford_t/342time.qasm
+time: 0.159354s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/343time.qasm
+time: 0.177941s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/344time.qasm
+time: 0.107429s
+MAX node: 268
+final node: 268
+/home/gaodc/TDD_C/Benchmark/clifford_t/345time.qasm
+time: 0.14343s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/346time.qasm
+time: 0.115542s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/347time.qasm
+time: 0.112724s
+MAX node: 576
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/348time.qasm
+time: 0.117509s
+MAX node: 768
+final node: 756
+/home/gaodc/TDD_C/Benchmark/clifford_t/349time.qasm
+time: 0.109455s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/350time.qasm
+time: 0.232852s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/351time.qasm
+time: 0.086405s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/352time.qasm
+time: 0.132309s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/353time.qasm
+time: 0.119509s
+MAX node: 1020
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/354time.qasm
+time: 0.225535s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/355time.qasm
+time: 0.126076s
+MAX node: 1024
+final node: 762
+/home/gaodc/TDD_C/Benchmark/clifford_t/356time.qasm
+time: 0.252184s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/357time.qasm
+time: 0.134451s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/358time.qasm
+time: 0.113223s
+MAX node: 896
+final node: 896
+/home/gaodc/TDD_C/Benchmark/clifford_t/359time.qasm
+time: 0.188422s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/360time.qasm
+time: 0.209682s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/361time.qasm
+time: 0.216148s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/362time.qasm
+time: 0.120641s
+MAX node: 1021
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/363time.qasm
+time: 0.126433s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/364time.qasm
+time: 0.142329s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/365time.qasm
+time: 0.111519s
+MAX node: 997
+final node: 997
+/home/gaodc/TDD_C/Benchmark/clifford_t/366time.qasm
+time: 0.202872s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/367time.qasm
+time: 0.112609s
+MAX node: 1020
+final node: 884
+/home/gaodc/TDD_C/Benchmark/clifford_t/368time.qasm
+time: 0.183633s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/369time.qasm
+time: 0.234951s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/370time.qasm
+time: 0.096566s
+MAX node: 748
+final node: 748
+/home/gaodc/TDD_C/Benchmark/clifford_t/371time.qasm
+time: 0.218131s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/372time.qasm
+time: 0.198038s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/373time.qasm
+time: 0.226017s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/374time.qasm
+time: 0.106523s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/375time.qasm
+time: 0.161646s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/376time.qasm
+time: 0.138768s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/377time.qasm
+time: 0.097289s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/378time.qasm
+time: 0.195222s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/379time.qasm
+time: 0.143917s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/380time.qasm
+time: 0.163732s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/381time.qasm
+time: 0.205893s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/382time.qasm
+time: 0.122667s
+MAX node: 1020
+final node: 1006
+/home/gaodc/TDD_C/Benchmark/clifford_t/383time.qasm
+time: 0.182143s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/384time.qasm
+time: 0.275933s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/385time.qasm
+time: 0.229134s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/386time.qasm
+time: 0.085415s
+MAX node: 386
+final node: 354
+/home/gaodc/TDD_C/Benchmark/clifford_t/387time.qasm
+time: 0.129764s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/388time.qasm
+time: 0.16209s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/389time.qasm
+time: 0.147926s
+MAX node: 1021
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/390time.qasm
+time: 0.140905s
+MAX node: 1024
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/391time.qasm
+time: 0.228564s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/392time.qasm
+time: 0.119204s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/393time.qasm
+time: 0.201135s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/394time.qasm
+time: 0.052599s
+MAX node: 224
+final node: 224
+/home/gaodc/TDD_C/Benchmark/clifford_t/395time.qasm
+time: 0.178896s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/396time.qasm
+time: 0.134265s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/397time.qasm
+time: 0.131088s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/398time.qasm
+time: 0.175687s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/399time.qasm
+time: 0.218138s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/400time.qasm
+time: 0.159542s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/401time.qasm
+time: 0.143446s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/402time.qasm
+time: 0.139757s
+MAX node: 1024
+final node: 1016
+/home/gaodc/TDD_C/Benchmark/clifford_t/403time.qasm
+time: 0.144641s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/404time.qasm
+time: 0.143696s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/405time.qasm
+time: 0.123631s
+MAX node: 1024
+final node: 1012
+/home/gaodc/TDD_C/Benchmark/clifford_t/406time.qasm
+time: 0.173567s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/407time.qasm
+time: 0.208873s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/408time.qasm
+time: 0.166574s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/409time.qasm
+time: 0.120359s
+MAX node: 768
+final node: 760
+/home/gaodc/TDD_C/Benchmark/clifford_t/410time.qasm
+time: 0.120742s
+MAX node: 760
+final node: 676
+/home/gaodc/TDD_C/Benchmark/clifford_t/411time.qasm
+time: 0.182906s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/412time.qasm
+time: 0.177833s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/413time.qasm
+time: 0.188837s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/414time.qasm
+time: 0.179147s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/415time.qasm
+time: 0.228288s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/416time.qasm
+time: 0.124927s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/417time.qasm
+time: 0.183683s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/418time.qasm
+time: 0.101577s
+MAX node: 766
+final node: 766
+/home/gaodc/TDD_C/Benchmark/clifford_t/419time.qasm
+time: 0.163915s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/420time.qasm
+time: 0.162365s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/421time.qasm
+time: 0.209159s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/422time.qasm
+time: 0.107943s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/423time.qasm
+time: 0.204478s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/424time.qasm
+time: 0.118201s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/425time.qasm
+time: 0.192853s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/426time.qasm
+time: 0.235395s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/427time.qasm
+time: 0.130792s
+MAX node: 768
+final node: 704
+/home/gaodc/TDD_C/Benchmark/clifford_t/428time.qasm
+time: 0.220924s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/429time.qasm
+time: 0.126449s
+MAX node: 1024
+final node: 386
+/home/gaodc/TDD_C/Benchmark/clifford_t/430time.qasm
+time: 0.183992s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/431time.qasm
+time: 0.154264s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/432time.qasm
+time: 0.09814s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/433time.qasm
+time: 0.111206s
+MAX node: 960
+final node: 960
+/home/gaodc/TDD_C/Benchmark/clifford_t/434time.qasm
+time: 0.190177s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/435time.qasm
+time: 0.165436s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/436time.qasm
+time: 0.158613s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/437time.qasm
+time: 0.078417s
+MAX node: 272
+final node: 261
+/home/gaodc/TDD_C/Benchmark/clifford_t/438time.qasm
+time: 0.180392s
+MAX node: 1018
+final node: 1013
+/home/gaodc/TDD_C/Benchmark/clifford_t/439time.qasm
+time: 0.17769s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/440time.qasm
+time: 0.151906s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/441time.qasm
+time: 0.132797s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/442time.qasm
+time: 0.156672s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/443time.qasm
+time: 0.186971s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/444time.qasm
+time: 0.132706s
+MAX node: 1024
+final node: 1019
+/home/gaodc/TDD_C/Benchmark/clifford_t/445time.qasm
+time: 0.215745s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/446time.qasm
+time: 0.265429s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/447time.qasm
+time: 0.141594s
+MAX node: 1018
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/448time.qasm
+time: 0.174189s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/449time.qasm
+time: 0.178679s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/450time.qasm
+time: 0.208776s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/451time.qasm
+time: 0.135233s
+MAX node: 592
+final node: 592
+/home/gaodc/TDD_C/Benchmark/clifford_t/452time.qasm
+time: 0.100055s
+MAX node: 1022
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/453time.qasm
+time: 0.193021s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/454time.qasm
+time: 0.122261s
+MAX node: 640
+final node: 639
+/home/gaodc/TDD_C/Benchmark/clifford_t/455time.qasm
+time: 0.084516s
+MAX node: 537
+final node: 537
+/home/gaodc/TDD_C/Benchmark/clifford_t/456time.qasm
+time: 0.166789s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/457time.qasm
+time: 0.277991s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/458time.qasm
+time: 0.157843s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/459time.qasm
+time: 0.118767s
+MAX node: 727
+final node: 711
+/home/gaodc/TDD_C/Benchmark/clifford_t/460time.qasm
+time: 0.095686s
+MAX node: 512
+final node: 372
+/home/gaodc/TDD_C/Benchmark/clifford_t/461time.qasm
+time: 0.139247s
+MAX node: 1024
+final node: 888
+/home/gaodc/TDD_C/Benchmark/clifford_t/462time.qasm
+time: 0.193851s
+MAX node: 1022
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/463time.qasm
+time: 0.184752s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/464time.qasm
+time: 0.179521s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/465time.qasm
+time: 0.128848s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/466time.qasm
+time: 0.169207s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/467time.qasm
+time: 0.095788s
+MAX node: 486
+final node: 479
+/home/gaodc/TDD_C/Benchmark/clifford_t/468time.qasm
+time: 0.161163s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/469time.qasm
+time: 0.195664s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/470time.qasm
+time: 0.10473s
+MAX node: 514
+final node: 514
+/home/gaodc/TDD_C/Benchmark/clifford_t/471time.qasm
+time: 0.121029s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/472time.qasm
+time: 0.168736s
+MAX node: 1024
+final node: 1010
+/home/gaodc/TDD_C/Benchmark/clifford_t/473time.qasm
+time: 0.12948s
+MAX node: 1024
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/474time.qasm
+time: 0.180967s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/475time.qasm
+time: 0.135255s
+MAX node: 1024
+final node: 516
+/home/gaodc/TDD_C/Benchmark/clifford_t/476time.qasm
+time: 0.275271s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/477time.qasm
+time: 0.107041s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/478time.qasm
+time: 0.13563s
+MAX node: 768
+final node: 639
+/home/gaodc/TDD_C/Benchmark/clifford_t/479time.qasm
+time: 0.21048s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/480time.qasm
+time: 0.112781s
+MAX node: 1016
+final node: 634
+/home/gaodc/TDD_C/Benchmark/clifford_t/481time.qasm
+time: 0.204266s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/482time.qasm
+time: 0.113705s
+MAX node: 1024
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/483time.qasm
+time: 0.163905s
+MAX node: 1024
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/484time.qasm
+time: 0.171787s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/485time.qasm
+time: 0.178374s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/486time.qasm
+time: 0.136317s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/487time.qasm
+time: 0.148032s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/488time.qasm
+time: 0.178475s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/489time.qasm
+time: 0.099149s
+MAX node: 768
+final node: 514
+/home/gaodc/TDD_C/Benchmark/clifford_t/490time.qasm
+time: 0.168007s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/491time.qasm
+time: 0.121907s
+MAX node: 1010
+final node: 924
+/home/gaodc/TDD_C/Benchmark/clifford_t/492time.qasm
+time: 0.180223s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/493time.qasm
+time: 0.132175s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/494time.qasm
+time: 0.148084s
+MAX node: 1021
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/495time.qasm
+time: 0.205861s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/496time.qasm
+time: 0.192686s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/497time.qasm
+time: 0.122415s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/498time.qasm
+time: 0.135113s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/499time.qasm
+time: 0.200092s
+MAX node: 1022
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/500time.qasm
+time: 0.115822s
+MAX node: 576
+final node: 566
+/home/gaodc/TDD_C/Benchmark/clifford_t/501time.qasm
+time: 0.114017s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/502time.qasm
+time: 0.110625s
+MAX node: 1020
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/503time.qasm
+time: 0.169275s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/504time.qasm
+time: 0.128854s
+MAX node: 896
+final node: 875
+/home/gaodc/TDD_C/Benchmark/clifford_t/505time.qasm
+time: 0.159981s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/506time.qasm
+time: 0.168748s
+MAX node: 1024
+final node: 1015
+/home/gaodc/TDD_C/Benchmark/clifford_t/507time.qasm
+time: 0.090269s
+MAX node: 489
+final node: 472
+/home/gaodc/TDD_C/Benchmark/clifford_t/508time.qasm
+time: 0.136829s
+MAX node: 1022
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/509time.qasm
+time: 0.071825s
+MAX node: 321
+final node: 321
+/home/gaodc/TDD_C/Benchmark/clifford_t/510time.qasm
+time: 0.134855s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/511time.qasm
+time: 0.175194s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/512time.qasm
+time: 0.158029s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/513time.qasm
+time: 0.142827s
+MAX node: 1023
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/514time.qasm
+time: 0.101979s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/515time.qasm
+time: 0.194551s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/516time.qasm
+time: 0.1154s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/517time.qasm
+time: 0.164644s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/518time.qasm
+time: 0.230746s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/519time.qasm
+time: 0.100592s
+MAX node: 1003
+final node: 882
+/home/gaodc/TDD_C/Benchmark/clifford_t/520time.qasm
+time: 0.145143s
+MAX node: 1024
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/521time.qasm
+time: 0.119977s
+MAX node: 1024
+final node: 1015
+/home/gaodc/TDD_C/Benchmark/clifford_t/522time.qasm
+time: 0.133678s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/523time.qasm
+time: 0.183061s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/524time.qasm
+time: 0.151615s
+MAX node: 520
+final node: 514
+/home/gaodc/TDD_C/Benchmark/clifford_t/525time.qasm
+time: 0.195849s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/526time.qasm
+time: 0.188837s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/527time.qasm
+time: 0.152185s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/528time.qasm
+time: 0.17296s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/529time.qasm
+time: 0.158013s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/530time.qasm
+time: 0.212826s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/531time.qasm
+time: 0.092118s
+MAX node: 636
+final node: 636
+/home/gaodc/TDD_C/Benchmark/clifford_t/532time.qasm
+time: 0.137623s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/533time.qasm
+time: 0.114696s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/534time.qasm
+time: 0.092333s
+MAX node: 496
+final node: 488
+/home/gaodc/TDD_C/Benchmark/clifford_t/535time.qasm
+time: 0.252046s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/536time.qasm
+time: 0.168599s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/537time.qasm
+time: 0.170931s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/538time.qasm
+time: 0.081147s
+MAX node: 1024
+final node: 1016
+/home/gaodc/TDD_C/Benchmark/clifford_t/539time.qasm
+time: 0.203079s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/540time.qasm
+time: 0.116285s
+MAX node: 888
+final node: 750
+/home/gaodc/TDD_C/Benchmark/clifford_t/541time.qasm
+time: 0.124308s
+MAX node: 1024
+final node: 992
+/home/gaodc/TDD_C/Benchmark/clifford_t/542time.qasm
+time: 0.137266s
+MAX node: 764
+final node: 764
+/home/gaodc/TDD_C/Benchmark/clifford_t/543time.qasm
+time: 0.176022s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/544time.qasm
+time: 0.115394s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/545time.qasm
+time: 0.130832s
+MAX node: 1018
+final node: 979
+/home/gaodc/TDD_C/Benchmark/clifford_t/546time.qasm
+time: 0.182597s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/547time.qasm
+time: 0.145449s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/548time.qasm
+time: 0.207023s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/549time.qasm
+time: 0.098525s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/550time.qasm
+time: 0.147506s
+MAX node: 1024
+final node: 830
+/home/gaodc/TDD_C/Benchmark/clifford_t/551time.qasm
+time: 0.089512s
+MAX node: 828
+final node: 828
+/home/gaodc/TDD_C/Benchmark/clifford_t/552time.qasm
+time: 0.203834s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/553time.qasm
+time: 0.222869s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/554time.qasm
+time: 0.226526s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/555time.qasm
+time: 0.175979s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/556time.qasm
+time: 0.21378s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/557time.qasm
+time: 0.206843s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/558time.qasm
+time: 0.239849s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/559time.qasm
+time: 0.082491s
+MAX node: 386
+final node: 262
+/home/gaodc/TDD_C/Benchmark/clifford_t/560time.qasm
+time: 0.190089s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/561time.qasm
+time: 0.164319s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/562time.qasm
+time: 0.225267s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/563time.qasm
+time: 0.185809s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/564time.qasm
+time: 0.120253s
+MAX node: 994
+final node: 993
+/home/gaodc/TDD_C/Benchmark/clifford_t/565time.qasm
+time: 0.177966s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/566time.qasm
+time: 0.163842s
+MAX node: 1022
+final node: 1000
+/home/gaodc/TDD_C/Benchmark/clifford_t/567time.qasm
+time: 0.124403s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/568time.qasm
+time: 0.236117s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/569time.qasm
+time: 0.126329s
+MAX node: 1016
+final node: 1016
+/home/gaodc/TDD_C/Benchmark/clifford_t/570time.qasm
+time: 0.257406s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/571time.qasm
+time: 0.117695s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/572time.qasm
+time: 0.162406s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/573time.qasm
+time: 0.065207s
+MAX node: 376
+final node: 376
+/home/gaodc/TDD_C/Benchmark/clifford_t/574time.qasm
+time: 0.193248s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/575time.qasm
+time: 0.1412s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/576time.qasm
+time: 0.183013s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/577time.qasm
+time: 0.231337s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/578time.qasm
+time: 0.120277s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/579time.qasm
+time: 0.150003s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/580time.qasm
+time: 0.117267s
+MAX node: 688
+final node: 688
+/home/gaodc/TDD_C/Benchmark/clifford_t/581time.qasm
+time: 0.151183s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/582time.qasm
+time: 0.204939s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/583time.qasm
+time: 0.159553s
+MAX node: 1023
+final node: 950
+/home/gaodc/TDD_C/Benchmark/clifford_t/584time.qasm
+time: 0.111477s
+MAX node: 544
+final node: 528
+/home/gaodc/TDD_C/Benchmark/clifford_t/585time.qasm
+time: 0.128525s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/586time.qasm
+time: 0.164576s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/587time.qasm
+time: 0.184885s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/588time.qasm
+time: 0.196117s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/589time.qasm
+time: 0.170641s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/590time.qasm
+time: 0.149682s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/591time.qasm
+time: 0.102068s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/592time.qasm
+time: 0.223991s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/593time.qasm
+time: 0.299076s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/594time.qasm
+time: 0.179474s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/595time.qasm
+time: 0.218827s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/596time.qasm
+time: 0.163349s
+MAX node: 1024
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/597time.qasm
+time: 0.158299s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/598time.qasm
+time: 0.20322s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/599time.qasm
+time: 0.177s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/600time.qasm
+time: 0.123145s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/601time.qasm
+time: 0.140984s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/602time.qasm
+time: 0.114065s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/603time.qasm
+time: 0.180567s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/604time.qasm
+time: 0.219089s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/605time.qasm
+time: 0.164594s
+MAX node: 768
+final node: 767
+/home/gaodc/TDD_C/Benchmark/clifford_t/606time.qasm
+time: 0.175533s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/607time.qasm
+time: 0.165653s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/608time.qasm
+time: 0.107478s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/609time.qasm
+time: 0.180179s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/610time.qasm
+time: 0.176461s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/611time.qasm
+time: 0.221225s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/612time.qasm
+time: 0.170003s
+MAX node: 1024
+final node: 898
+/home/gaodc/TDD_C/Benchmark/clifford_t/613time.qasm
+time: 0.168236s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/614time.qasm
+time: 0.240554s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/615time.qasm
+time: 0.136981s
+MAX node: 544
+final node: 386
+/home/gaodc/TDD_C/Benchmark/clifford_t/616time.qasm
+time: 0.196738s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/617time.qasm
+time: 0.120384s
+MAX node: 767
+final node: 766
+/home/gaodc/TDD_C/Benchmark/clifford_t/618time.qasm
+time: 0.173861s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/619time.qasm
+time: 0.199562s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/620time.qasm
+time: 0.16186s
+MAX node: 1021
+final node: 1019
+/home/gaodc/TDD_C/Benchmark/clifford_t/621time.qasm
+time: 0.16564s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/622time.qasm
+time: 0.146483s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/623time.qasm
+time: 0.183804s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/624time.qasm
+time: 0.200764s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/625time.qasm
+time: 0.260249s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/626time.qasm
+time: 0.195371s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/627time.qasm
+time: 0.119612s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/628time.qasm
+time: 0.261479s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/629time.qasm
+time: 0.131794s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/630time.qasm
+time: 0.214671s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/631time.qasm
+time: 0.133283s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/632time.qasm
+time: 0.134971s
+MAX node: 996
+final node: 635
+/home/gaodc/TDD_C/Benchmark/clifford_t/633time.qasm
+time: 0.163107s
+MAX node: 1024
+final node: 896
+/home/gaodc/TDD_C/Benchmark/clifford_t/634time.qasm
+time: 0.101852s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/635time.qasm
+time: 0.205786s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/636time.qasm
+time: 0.174154s
+MAX node: 1002
+final node: 1001
+/home/gaodc/TDD_C/Benchmark/clifford_t/637time.qasm
+time: 0.211481s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/638time.qasm
+time: 0.186673s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/639time.qasm
+time: 0.195688s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/640time.qasm
+time: 0.146177s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/641time.qasm
+time: 0.186863s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/642time.qasm
+time: 0.207458s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/643time.qasm
+time: 0.263826s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/644time.qasm
+time: 0.234507s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/645time.qasm
+time: 0.112155s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/646time.qasm
+time: 0.265149s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/647time.qasm
+time: 0.148683s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/648time.qasm
+time: 0.116257s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/649time.qasm
+time: 0.079532s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/650time.qasm
+time: 0.108839s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/651time.qasm
+time: 0.080712s
+MAX node: 380
+final node: 256
+/home/gaodc/TDD_C/Benchmark/clifford_t/652time.qasm
+time: 0.175129s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/653time.qasm
+time: 0.181225s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/654time.qasm
+time: 0.157167s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/655time.qasm
+time: 0.24004s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/656time.qasm
+time: 0.13469s
+MAX node: 528
+final node: 528
+/home/gaodc/TDD_C/Benchmark/clifford_t/657time.qasm
+time: 0.182278s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/658time.qasm
+time: 0.244255s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/659time.qasm
+time: 0.149999s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/660time.qasm
+time: 0.216584s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/661time.qasm
+time: 0.169327s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/662time.qasm
+time: 0.127599s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/663time.qasm
+time: 0.159397s
+MAX node: 1023
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/664time.qasm
+time: 0.21704s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/665time.qasm
+time: 0.130048s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/666time.qasm
+time: 0.113842s
+MAX node: 640
+final node: 639
+/home/gaodc/TDD_C/Benchmark/clifford_t/667time.qasm
+time: 0.189866s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/668time.qasm
+time: 0.127489s
+MAX node: 1024
+final node: 766
+/home/gaodc/TDD_C/Benchmark/clifford_t/669time.qasm
+time: 0.205195s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/670time.qasm
+time: 0.138837s
+MAX node: 1024
+final node: 767
+/home/gaodc/TDD_C/Benchmark/clifford_t/671time.qasm
+time: 0.118033s
+MAX node: 1021
+final node: 1012
+/home/gaodc/TDD_C/Benchmark/clifford_t/672time.qasm
+time: 0.135929s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/673time.qasm
+time: 0.167788s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/674time.qasm
+time: 0.101489s
+MAX node: 858
+final node: 858
+/home/gaodc/TDD_C/Benchmark/clifford_t/675time.qasm
+time: 0.130353s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/676time.qasm
+time: 0.126936s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/677time.qasm
+time: 0.185986s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/678time.qasm
+time: 0.131435s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/679time.qasm
+time: 0.11726s
+MAX node: 1022
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/680time.qasm
+time: 0.07997s
+MAX node: 552
+final node: 552
+/home/gaodc/TDD_C/Benchmark/clifford_t/681time.qasm
+time: 0.114347s
+MAX node: 520
+final node: 520
+/home/gaodc/TDD_C/Benchmark/clifford_t/682time.qasm
+time: 0.156365s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/683time.qasm
+time: 0.14302s
+MAX node: 1024
+final node: 871
+/home/gaodc/TDD_C/Benchmark/clifford_t/684time.qasm
+time: 0.158817s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/685time.qasm
+time: 0.192545s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/686time.qasm
+time: 0.141138s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/687time.qasm
+time: 0.197554s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/688time.qasm
+time: 0.177443s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/689time.qasm
+time: 0.180571s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/690time.qasm
+time: 0.158071s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/691time.qasm
+time: 0.164756s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/692time.qasm
+time: 0.182075s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/693time.qasm
+time: 0.125978s
+MAX node: 896
+final node: 896
+/home/gaodc/TDD_C/Benchmark/clifford_t/694time.qasm
+time: 0.191068s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/695time.qasm
+time: 0.185203s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/696time.qasm
+time: 0.218924s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/697time.qasm
+time: 0.104967s
+MAX node: 752
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/698time.qasm
+time: 0.100197s
+MAX node: 768
+final node: 757
+/home/gaodc/TDD_C/Benchmark/clifford_t/699time.qasm
+time: 0.069025s
+MAX node: 576
+final node: 304
+/home/gaodc/TDD_C/Benchmark/clifford_t/700time.qasm
+time: 0.183187s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/701time.qasm
+time: 0.179695s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/702time.qasm
+time: 0.213964s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/703time.qasm
+time: 0.205137s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/704time.qasm
+time: 0.105702s
+MAX node: 1001
+final node: 1001
+/home/gaodc/TDD_C/Benchmark/clifford_t/705time.qasm
+time: 0.077818s
+MAX node: 584
+final node: 584
+/home/gaodc/TDD_C/Benchmark/clifford_t/706time.qasm
+time: 0.207056s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/707time.qasm
+time: 0.195049s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/708time.qasm
+time: 0.074383s
+MAX node: 632
+final node: 632
+/home/gaodc/TDD_C/Benchmark/clifford_t/709time.qasm
+time: 0.220355s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/710time.qasm
+time: 0.219521s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/711time.qasm
+time: 0.156316s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/712time.qasm
+time: 0.165476s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/713time.qasm
+time: 0.104163s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/714time.qasm
+time: 0.102138s
+MAX node: 638
+final node: 638
+/home/gaodc/TDD_C/Benchmark/clifford_t/715time.qasm
+time: 0.093791s
+MAX node: 1024
+final node: 1017
+/home/gaodc/TDD_C/Benchmark/clifford_t/716time.qasm
+time: 0.120478s
+MAX node: 996
+final node: 769
+/home/gaodc/TDD_C/Benchmark/clifford_t/717time.qasm
+time: 0.232707s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/718time.qasm
+time: 0.229107s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/719time.qasm
+time: 0.195928s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/720time.qasm
+time: 0.20167s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/721time.qasm
+time: 0.119459s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/722time.qasm
+time: 0.053869s
+MAX node: 176
+final node: 176
+/home/gaodc/TDD_C/Benchmark/clifford_t/723time.qasm
+time: 0.218741s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/724time.qasm
+time: 0.126013s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/725time.qasm
+time: 0.153572s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/726time.qasm
+time: 0.115992s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/727time.qasm
+time: 0.15814s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/728time.qasm
+time: 0.180422s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/729time.qasm
+time: 0.100646s
+MAX node: 704
+final node: 476
+/home/gaodc/TDD_C/Benchmark/clifford_t/730time.qasm
+time: 0.25429s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/731time.qasm
+time: 0.161361s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/732time.qasm
+time: 0.133078s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/733time.qasm
+time: 0.178197s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/734time.qasm
+time: 0.143926s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/735time.qasm
+time: 0.139522s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/736time.qasm
+time: 0.123625s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/737time.qasm
+time: 0.17195s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/738time.qasm
+time: 0.197029s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/739time.qasm
+time: 0.164037s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/740time.qasm
+time: 0.12513s
+MAX node: 896
+final node: 864
+/home/gaodc/TDD_C/Benchmark/clifford_t/741time.qasm
+time: 0.178013s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/742time.qasm
+time: 0.109915s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/743time.qasm
+time: 0.161274s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/744time.qasm
+time: 0.14223s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/745time.qasm
+time: 0.149895s
+MAX node: 1022
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/746time.qasm
+time: 0.075171s
+MAX node: 512
+final node: 512
+/home/gaodc/TDD_C/Benchmark/clifford_t/747time.qasm
+time: 0.14826s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/748time.qasm
+time: 0.188496s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/749time.qasm
+time: 0.109933s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/750time.qasm
+time: 0.171385s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/751time.qasm
+time: 0.118633s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/752time.qasm
+time: 0.151705s
+MAX node: 949
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/753time.qasm
+time: 0.184168s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/754time.qasm
+time: 0.145865s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/755time.qasm
+time: 0.195925s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/756time.qasm
+time: 0.178501s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/757time.qasm
+time: 0.112575s
+MAX node: 948
+final node: 948
+/home/gaodc/TDD_C/Benchmark/clifford_t/758time.qasm
+time: 0.189696s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/759time.qasm
+time: 0.248666s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/760time.qasm
+time: 0.182722s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/761time.qasm
+time: 0.140601s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/762time.qasm
+time: 0.191295s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/763time.qasm
+time: 0.117059s
+MAX node: 1008
+final node: 1008
+/home/gaodc/TDD_C/Benchmark/clifford_t/764time.qasm
+time: 0.131101s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/765time.qasm
+time: 0.185221s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/766time.qasm
+time: 0.243464s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/767time.qasm
+time: 0.07203s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/768time.qasm
+time: 0.224865s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/769time.qasm
+time: 0.213463s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/770time.qasm
+time: 0.198119s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/771time.qasm
+time: 0.104388s
+MAX node: 512
+final node: 512
+/home/gaodc/TDD_C/Benchmark/clifford_t/772time.qasm
+time: 0.152213s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/773time.qasm
+time: 0.129768s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/774time.qasm
+time: 0.183796s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/775time.qasm
+time: 0.151872s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/776time.qasm
+time: 0.147062s
+MAX node: 1024
+final node: 865
+/home/gaodc/TDD_C/Benchmark/clifford_t/777time.qasm
+time: 0.260912s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/778time.qasm
+time: 0.082651s
+MAX node: 321
+final node: 308
+/home/gaodc/TDD_C/Benchmark/clifford_t/779time.qasm
+time: 0.132461s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/780time.qasm
+time: 0.166047s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/781time.qasm
+time: 0.244413s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/782time.qasm
+time: 0.112822s
+MAX node: 1012
+final node: 984
+/home/gaodc/TDD_C/Benchmark/clifford_t/783time.qasm
+time: 0.211592s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/784time.qasm
+time: 0.144497s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/785time.qasm
+time: 0.207656s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/786time.qasm
+time: 0.249411s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/787time.qasm
+time: 0.1584s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/788time.qasm
+time: 0.232456s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/789time.qasm
+time: 0.192932s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/790time.qasm
+time: 0.179575s
+MAX node: 1024
+final node: 636
+/home/gaodc/TDD_C/Benchmark/clifford_t/791time.qasm
+time: 0.186834s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/792time.qasm
+time: 0.100672s
+MAX node: 576
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/793time.qasm
+time: 0.22703s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/794time.qasm
+time: 0.18561s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/795time.qasm
+time: 0.163179s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/796time.qasm
+time: 0.159452s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/797time.qasm
+time: 0.158925s
+MAX node: 1024
+final node: 1019
+/home/gaodc/TDD_C/Benchmark/clifford_t/798time.qasm
+time: 0.123404s
+MAX node: 1020
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/799time.qasm
+time: 0.260267s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/800time.qasm
+time: 0.16749s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/801time.qasm
+time: 0.190664s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/802time.qasm
+time: 0.149555s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/803time.qasm
+time: 0.127746s
+MAX node: 942
+final node: 912
+/home/gaodc/TDD_C/Benchmark/clifford_t/804time.qasm
+time: 0.184498s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/805time.qasm
+time: 0.174203s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/806time.qasm
+time: 0.192045s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/807time.qasm
+time: 0.10815s
+MAX node: 514
+final node: 514
+/home/gaodc/TDD_C/Benchmark/clifford_t/808time.qasm
+time: 0.139063s
+MAX node: 1022
+final node: 764
+/home/gaodc/TDD_C/Benchmark/clifford_t/809time.qasm
+time: 0.194527s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/810time.qasm
+time: 0.159954s
+MAX node: 1023
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/811time.qasm
+time: 0.171116s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/812time.qasm
+time: 0.201502s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/813time.qasm
+time: 0.186317s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/814time.qasm
+time: 0.147716s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/815time.qasm
+time: 0.171903s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/816time.qasm
+time: 0.195535s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/817time.qasm
+time: 0.173812s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/818time.qasm
+time: 0.213935s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/819time.qasm
+time: 0.104377s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/820time.qasm
+time: 0.222722s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/821time.qasm
+time: 0.207883s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/822time.qasm
+time: 0.120084s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/823time.qasm
+time: 0.125768s
+MAX node: 640
+final node: 448
+/home/gaodc/TDD_C/Benchmark/clifford_t/824time.qasm
+time: 0.124817s
+MAX node: 768
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/825time.qasm
+time: 0.159021s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/826time.qasm
+time: 0.081197s
+MAX node: 469
+final node: 463
+/home/gaodc/TDD_C/Benchmark/clifford_t/827time.qasm
+time: 0.176388s
+MAX node: 1000
+final node: 766
+/home/gaodc/TDD_C/Benchmark/clifford_t/828time.qasm
+time: 0.202461s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/829time.qasm
+time: 0.200513s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/830time.qasm
+time: 0.232923s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/831time.qasm
+time: 0.085742s
+MAX node: 540
+final node: 540
+/home/gaodc/TDD_C/Benchmark/clifford_t/832time.qasm
+time: 0.187904s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/833time.qasm
+time: 0.218603s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/834time.qasm
+time: 0.153671s
+MAX node: 1022
+final node: 1017
+/home/gaodc/TDD_C/Benchmark/clifford_t/835time.qasm
+time: 0.204226s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/836time.qasm
+time: 0.175735s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/837time.qasm
+time: 0.085175s
+MAX node: 1016
+final node: 1016
+/home/gaodc/TDD_C/Benchmark/clifford_t/838time.qasm
+time: 0.152398s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/839time.qasm
+time: 0.149062s
+MAX node: 1022
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/840time.qasm
+time: 0.218784s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/841time.qasm
+time: 0.23602s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/842time.qasm
+time: 0.205273s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/843time.qasm
+time: 0.151478s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/844time.qasm
+time: 0.117269s
+MAX node: 544
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/845time.qasm
+time: 0.193419s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/846time.qasm
+time: 0.117635s
+MAX node: 1020
+final node: 1016
+/home/gaodc/TDD_C/Benchmark/clifford_t/847time.qasm
+time: 0.221829s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/848time.qasm
+time: 0.217704s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/849time.qasm
+time: 0.192224s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/850time.qasm
+time: 0.140803s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/851time.qasm
+time: 0.183473s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/852time.qasm
+time: 0.205073s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/853time.qasm
+time: 0.123646s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/854time.qasm
+time: 0.137093s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/855time.qasm
+time: 0.161935s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/856time.qasm
+time: 0.186698s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/857time.qasm
+time: 0.131934s
+MAX node: 984
+final node: 983
+/home/gaodc/TDD_C/Benchmark/clifford_t/858time.qasm
+time: 0.237511s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/859time.qasm
+time: 0.16462s
+MAX node: 1018
+final node: 1018
+/home/gaodc/TDD_C/Benchmark/clifford_t/860time.qasm
+time: 0.071257s
+MAX node: 676
+final node: 395
+/home/gaodc/TDD_C/Benchmark/clifford_t/861time.qasm
+time: 0.224367s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/862time.qasm
+time: 0.143902s
+MAX node: 1024
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/863time.qasm
+time: 0.206089s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/864time.qasm
+time: 0.135292s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/865time.qasm
+time: 0.146321s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/866time.qasm
+time: 0.14028s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/867time.qasm
+time: 0.190772s
+MAX node: 1024
+final node: 1015
+/home/gaodc/TDD_C/Benchmark/clifford_t/868time.qasm
+time: 0.137941s
+MAX node: 936
+final node: 896
+/home/gaodc/TDD_C/Benchmark/clifford_t/869time.qasm
+time: 0.181951s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/870time.qasm
+time: 0.160841s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/871time.qasm
+time: 0.135496s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/872time.qasm
+time: 0.190684s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/873time.qasm
+time: 0.147161s
+MAX node: 1023
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/874time.qasm
+time: 0.176576s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/875time.qasm
+time: 0.192981s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/876time.qasm
+time: 0.093978s
+MAX node: 496
+final node: 475
+/home/gaodc/TDD_C/Benchmark/clifford_t/877time.qasm
+time: 0.174915s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/878time.qasm
+time: 0.1695s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/879time.qasm
+time: 0.098825s
+MAX node: 544
+final node: 544
+/home/gaodc/TDD_C/Benchmark/clifford_t/880time.qasm
+time: 0.15544s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/881time.qasm
+time: 0.154628s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/882time.qasm
+time: 0.124962s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/883time.qasm
+time: 0.108919s
+MAX node: 664
+final node: 664
+/home/gaodc/TDD_C/Benchmark/clifford_t/884time.qasm
+time: 0.150389s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/885time.qasm
+time: 0.161849s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/886time.qasm
+time: 0.217761s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/887time.qasm
+time: 0.166865s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/888time.qasm
+time: 0.180984s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/889time.qasm
+time: 0.15574s
+MAX node: 1016
+final node: 956
+/home/gaodc/TDD_C/Benchmark/clifford_t/890time.qasm
+time: 0.168702s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/891time.qasm
+time: 0.114672s
+MAX node: 992
+final node: 742
+/home/gaodc/TDD_C/Benchmark/clifford_t/892time.qasm
+time: 0.213804s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/893time.qasm
+time: 0.100002s
+MAX node: 516
+final node: 514
+/home/gaodc/TDD_C/Benchmark/clifford_t/894time.qasm
+time: 0.143846s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/895time.qasm
+time: 0.170721s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/896time.qasm
+time: 0.188634s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/897time.qasm
+time: 0.17837s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/898time.qasm
+time: 0.175052s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/899time.qasm
+time: 0.168187s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/900time.qasm
+time: 0.185883s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/901time.qasm
+time: 0.10949s
+MAX node: 988
+final node: 509
+/home/gaodc/TDD_C/Benchmark/clifford_t/902time.qasm
+time: 0.212031s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/903time.qasm
+time: 0.224348s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/904time.qasm
+time: 0.139792s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/905time.qasm
+time: 0.242853s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/906time.qasm
+time: 0.127481s
+MAX node: 528
+final node: 528
+/home/gaodc/TDD_C/Benchmark/clifford_t/907time.qasm
+time: 0.096656s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/908time.qasm
+time: 0.189624s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/909time.qasm
+time: 0.200905s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/910time.qasm
+time: 0.10327s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/911time.qasm
+time: 0.159786s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/912time.qasm
+time: 0.168552s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/913time.qasm
+time: 0.187328s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/914time.qasm
+time: 0.169923s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/915time.qasm
+time: 0.13073s
+MAX node: 1024
+final node: 1023
+/home/gaodc/TDD_C/Benchmark/clifford_t/916time.qasm
+time: 0.165205s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/917time.qasm
+time: 0.18627s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/918time.qasm
+time: 0.127195s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/919time.qasm
+time: 0.16653s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/920time.qasm
+time: 0.217391s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/921time.qasm
+time: 0.189248s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/922time.qasm
+time: 0.171022s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/923time.qasm
+time: 0.158188s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/924time.qasm
+time: 0.086182s
+MAX node: 384
+final node: 381
+/home/gaodc/TDD_C/Benchmark/clifford_t/925time.qasm
+time: 0.141189s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/926time.qasm
+time: 0.227678s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/927time.qasm
+time: 0.192134s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/928time.qasm
+time: 0.084603s
+MAX node: 228
+final node: 210
+/home/gaodc/TDD_C/Benchmark/clifford_t/929time.qasm
+time: 0.189803s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/930time.qasm
+time: 0.1677s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/931time.qasm
+time: 0.145724s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/932time.qasm
+time: 0.185144s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/933time.qasm
+time: 0.133254s
+MAX node: 544
+final node: 528
+/home/gaodc/TDD_C/Benchmark/clifford_t/934time.qasm
+time: 0.17897s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/935time.qasm
+time: 0.187497s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/936time.qasm
+time: 0.177164s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/937time.qasm
+time: 0.238477s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/938time.qasm
+time: 0.142734s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/939time.qasm
+time: 0.165423s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/940time.qasm
+time: 0.115671s
+MAX node: 1008
+final node: 1008
+/home/gaodc/TDD_C/Benchmark/clifford_t/941time.qasm
+time: 0.141383s
+MAX node: 1024
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/942time.qasm
+time: 0.193879s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/943time.qasm
+time: 0.08506s
+MAX node: 564
+final node: 564
+/home/gaodc/TDD_C/Benchmark/clifford_t/944time.qasm
+time: 0.131055s
+MAX node: 1024
+final node: 1021
+/home/gaodc/TDD_C/Benchmark/clifford_t/945time.qasm
+time: 0.177268s
+MAX node: 1024
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/946time.qasm
+time: 0.168879s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/947time.qasm
+time: 0.11135s
+MAX node: 765
+final node: 431
+/home/gaodc/TDD_C/Benchmark/clifford_t/948time.qasm
+time: 0.161645s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/949time.qasm
+time: 0.123503s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/950time.qasm
+time: 0.246003s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/951time.qasm
+time: 0.153704s
+MAX node: 1023
+final node: 1020
+/home/gaodc/TDD_C/Benchmark/clifford_t/952time.qasm
+time: 0.138846s
+MAX node: 1000
+final node: 1000
+/home/gaodc/TDD_C/Benchmark/clifford_t/953time.qasm
+time: 0.181118s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/954time.qasm
+time: 0.201074s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/955time.qasm
+time: 0.140384s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/956time.qasm
+time: 0.155895s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/957time.qasm
+time: 0.080505s
+MAX node: 352
+final node: 352
+/home/gaodc/TDD_C/Benchmark/clifford_t/958time.qasm
+time: 0.215092s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/959time.qasm
+time: 0.223403s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/960time.qasm
+time: 0.208644s
+MAX node: 1024
+final node: 1014
+/home/gaodc/TDD_C/Benchmark/clifford_t/961time.qasm
+time: 0.17355s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/962time.qasm
+time: 0.139963s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/963time.qasm
+time: 0.167857s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/964time.qasm
+time: 0.156856s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/965time.qasm
+time: 0.194491s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/966time.qasm
+time: 0.183591s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/967time.qasm
+time: 0.219607s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/968time.qasm
+time: 0.212632s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/969time.qasm
+time: 0.091369s
+MAX node: 416
+final node: 416
+/home/gaodc/TDD_C/Benchmark/clifford_t/970time.qasm
+time: 0.12977s
+MAX node: 768
+final node: 767
+/home/gaodc/TDD_C/Benchmark/clifford_t/971time.qasm
+time: 0.106376s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/972time.qasm
+time: 0.240111s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/973time.qasm
+time: 0.153819s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/974time.qasm
+time: 0.10732s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/975time.qasm
+time: 0.255838s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/976time.qasm
+time: 0.199102s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/977time.qasm
+time: 0.194811s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/978time.qasm
+time: 0.145269s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/979time.qasm
+time: 0.179121s
+MAX node: 1024
+final node: 1022
+/home/gaodc/TDD_C/Benchmark/clifford_t/980time.qasm
+time: 0.189288s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/981time.qasm
+time: 0.145232s
+MAX node: 544
+final node: 407
+/home/gaodc/TDD_C/Benchmark/clifford_t/982time.qasm
+time: 0.176458s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/983time.qasm
+time: 0.17215s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/984time.qasm
+time: 0.137807s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/985time.qasm
+time: 0.118302s
+MAX node: 576
+final node: 576
+/home/gaodc/TDD_C/Benchmark/clifford_t/986time.qasm
+time: 0.177459s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/987time.qasm
+time: 0.136493s
+MAX node: 768
+final node: 768
+/home/gaodc/TDD_C/Benchmark/clifford_t/988time.qasm
+time: 0.127564s
+MAX node: 894
+final node: 832
+/home/gaodc/TDD_C/Benchmark/clifford_t/989time.qasm
+time: 0.149569s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/990time.qasm
+time: 0.194325s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/991time.qasm
+time: 0.166696s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/992time.qasm
+time: 0.281955s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/993time.qasm
+time: 0.195757s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/994time.qasm
+time: 0.222886s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/995time.qasm
+time: 0.151886s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/996time.qasm
+time: 0.153435s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/997time.qasm
+time: 0.140808s
+MAX node: 640
+final node: 640
+/home/gaodc/TDD_C/Benchmark/clifford_t/998time.qasm
+time: 0.163289s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/999time.qasm
+time: 0.212549s
+MAX node: 1024
+final node: 1024
+/home/gaodc/TDD_C/Benchmark/clifford_t/1000time.qasm
+time: 0.123965s
+MAX node: 1024
+final node: 1024

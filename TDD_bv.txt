@@ -1,0 +1,17 @@
+simulate:1
+Benchmark/combinational/bv/bv_30.qasm
+time: 0.018276s
+MAX node: 31
+final node: 31
+simulate:1
+Benchmark/combinational/bv/bv_50.qasm
+time: 0.037776s
+MAX node: 51
+final node: 51
+simulate:1
+Benchmark/combinational/bv/bv_100.qasm
+time: 0.109938s
+MAX node: 101
+final node: 101
+simulate:1
+Benchmark/combinational/bv/bv_200.qasm

@@ -1,10 +1,12 @@
 /home/gaodc/TDD_C/Benchmark/clifford_cs/1time.qasm
+time: 0.193401s
+MAX node: 1024
+final node: 1024
 /home/gaodc/TDD_C/Benchmark/clifford_cs/2time.qasm
+time: 0.074919s
+MAX node: 366
+final node: 366
 /home/gaodc/TDD_C/Benchmark/clifford_cs/3time.qasm
-/home/gaodc/TDD_C/Benchmark/clifford_cs/4time.qasm
-/home/gaodc/TDD_C/Benchmark/clifford_cs/5time.qasm
-/home/gaodc/TDD_C/Benchmark/clifford_cs/6time.qasm
-/home/gaodc/TDD_C/Benchmark/clifford_cs/7time.qasm
-/home/gaodc/TDD_C/Benchmark/clifford_cs/8time.qasm
-/home/gaodc/TDD_C/Benchmark/clifford_cs/9time.qasm
-/home/gaodc/TDD_C/Benchmark/clifford_cs/10time.qasm
+time: 0.096662s
+MAX node: 758
+final node: 750

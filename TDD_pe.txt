@@ -1,0 +1,15 @@
+simulate:1
+Benchmark/combinational/pe/pe_10.qasm
+time: 0.012819s
+MAX node: 12
+final node: 12
+simulate:1
+Benchmark/combinational/pe/pe_20.qasm
+time: 0.0655s
+MAX node: 22
+final node: 22
+simulate:1
+Benchmark/combinational/pe/pe_30.qasm
+time: 0.141677s
+MAX node: 32
+final node: 32

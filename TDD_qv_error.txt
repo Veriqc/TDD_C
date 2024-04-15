@@ -1,0 +1,9 @@
+Program failed with argument 0: terminate called after throwing an instance of 'std::invalid_argument'
+  what():  Unsupported gate: u
+
+Program failed with argument 1: terminate called after throwing an instance of 'std::invalid_argument'
+  what():  Unsupported gate: u
+
+Program failed with argument 2: terminate called after throwing an instance of 'std::invalid_argument'
+  what():  Unsupported gate: u
+

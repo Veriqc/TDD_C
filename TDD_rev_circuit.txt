@@ -1,0 +1,8 @@
+simulate:1
+Benchmark/combinational/rev_circuit/hwb10ps.qasm
+simulate:1
+Benchmark/combinational/rev_circuit/hwb12_55998_198928.qasm
+simulate:1
+Benchmark/combinational/rev_circuit/hwb9-1541.qasm
+simulate:1
+Benchmark/combinational/rev_circuit/hwb4tc.qasm
