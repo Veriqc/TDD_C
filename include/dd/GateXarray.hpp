@@ -143,6 +143,13 @@ namespace xgate{
         }
     };
 	}
+
+    xt::xarray<dd::ComplexValue> U2mat(double phi, double lambda){
+        return xt::xarray<dd::ComplexValue>{
+            {complex_SQRT2_2,{-SQRT2_2 *std::cos(lambda),-SQRT2_2 * std::sin(lambda)}},
+            {{SQRT2_2*std::cos(phi), SQRT2_2*std::sin(phi)},{SQRT2_2* std::cos(lambda+phi), SQRT2_2* std::sin(lambda+phi)}}
+        };
+    }
 	xt::xarray<dd::ComplexValue> U3mat(double lambda, double phi, double theta) {
 	return xt::xarray<dd::ComplexValue>{
             {
@@ -169,6 +176,34 @@ namespace xgate{
                 std::sin(lambda)
                 }
             }
+        };
+	}
+
+    xt::xarray<dd::ComplexValue> Rzmat(double lambda) {
+	return xt::xarray<dd::ComplexValue>{
+            {{std::cos(lambda/2.),
+                -1*std::sin(lambda/2.)}
+                ,complex_zero},
+            {
+                complex_zero,
+                {std::cos(lambda/2.),
+                std::sin(lambda/2.)
+                }
+            }
+        };
+	}
+
+    xt::xarray<dd::ComplexValue> Rxmat(double lambda) {
+	return xt::xarray<dd::ComplexValue>{
+            {{std::cos(lambda/2.),0.},{0.,-1*std::sin(lambda/2)}},
+            {{0.,-1*std::sin(lambda/2.)},{cos(lambda/2.),0.}}
+        };
+	}
+
+    xt::xarray<dd::ComplexValue> Rymat(double lambda) {
+	return xt::xarray<dd::ComplexValue>{
+            {{std::cos(lambda/2.),0.},{-1*std::sin(lambda/2),0.}},
+            {{std::sin(lambda/2.),0.},{cos(lambda/2.),0.}}
         };
 	}
 
