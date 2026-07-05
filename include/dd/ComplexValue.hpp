@@ -17,6 +17,14 @@ namespace dd {
 struct ComplexValue {
   double r, i;
 
+  [[nodiscard]] constexpr bool exactlyZero() const {
+    return r == 0. && i == 0.;
+  }
+
+  [[nodiscard]] constexpr bool exactlyOne() const {
+    return r == 1. && i == 0.;
+  }
+
   [[nodiscard]] constexpr bool
   approximatelyEquals(const ComplexValue& c) const {
     return ComplexTable<>::Entry::approximatelyEquals(r, c.r) &&

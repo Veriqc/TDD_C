@@ -708,6 +708,7 @@ xt::xarray<dd::ComplexValue> getOpData(const std::unique_ptr<qc::Operation>& op)
     static const std::map<std::string, xt::xarray<dd::ComplexValue>> supportGate = {
         {"x", xgate::Xmat}, {"y", xgate::Ymat}, {"z", xgate::Zmat}, {"h", xgate::Hmat},
         {"s", xgate::Smat}, {"sdg", xgate::Sdagmat}, {"t", xgate::Tmat}, {"tdg", xgate::Tdagmat},
+        {"sx", xgate::SXmat}, {"sxdg", xgate::SXdagmat},
         {"swap", xgate::SWAPmat},
     };
 
@@ -744,7 +745,7 @@ xt::xarray<dd::ComplexValue> getOpData(const std::unique_ptr<qc::Operation>& op)
 		res = xgate::U2mat(parameters[0],parameters[1]);
 	}
 	else if (Npara == 3 && gateName == "u") {
-        res = xgate::U3mat(parameters[0],parameters[1],parameters[2]);
+        res = xgate::U3mat(parameters[2],parameters[1],parameters[0]);
     } 
     else{
 		// If no condition is met, throw an exception

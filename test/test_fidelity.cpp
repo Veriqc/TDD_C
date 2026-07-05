@@ -232,15 +232,16 @@ void applyBellPairFriendlyOrder(dd::Package<>& ddpackage, const int qubitCount, 
     ddpackage.varOrder = std::move(order);
 }
 
-TDD makeZeroState(const int qubitCount, std::shared_ptr<dd::Package<>>& ddpackage) {
+TDD makeZeroState(const int qubitCount, std::shared_ptr<dd::Package<>>& ddpackage, const double perQubitScale = 1.0) {
     TensorNetwork tensorNetwork;
     for (int qubit = 0; qubit < qubitCount; ++qubit) {
-        tensorNetwork.add_ts(Tensor(stateToArray(BasisStates::zero), {{"x" + std::to_string(qubit) + "_0", 0}}));
+        xt::xarray<dd::ComplexValue> scaledZero = {dd::ComplexValue{perQubitScale, 0.0}, dd::ComplexValue{0.0, 0.0}};
+        tensorNetwork.add_ts(Tensor(scaledZero, {{"x" + std::to_string(qubit) + "_0", 0}}));
     }
     return tensorNetwork.cont(ddpackage);
 }
 
-ContractionStats contractWithStats(dd::TensorNetwork* tensorNetwork, std::shared_ptr<dd::Package<>>& ddpackage, const int qubitCount) {
+ContractionStats contractWithStats(dd::TensorNetwork* tensorNetwork, std::shared_ptr<dd::Package<>>& ddpackage, const int qubitCount, const double perQubitScale = 1.0) {
     if (!ddpackage) {
         throw std::runtime_error("ddpackage is null");
     }
@@ -261,7 +262,7 @@ ContractionStats contractWithStats(dd::TensorNetwork* tensorNetwork, std::shared
                   << std::endl;
     }
 
-    TDD result = makeZeroState(qubitCount, ddpackage);
+    TDD result = makeZeroState(qubitCount, ddpackage, perQubitScale);
     ddpackage->incRef(result.e);
     unsigned int maxNode = ddpackage->size(result.e);
 
@@ -369,16 +370,18 @@ int main(int argc, char* argv[]) {
         auto evaluationCircuitPtr = std::make_shared<qc::QuantumComputation>(evaluationCircuit);
         auto ddPack = std::make_shared<dd::Package<>>(3 * evaluationCircuitPtr->getNqubits());
         auto tensorNetwork = cir_2_tn(evaluationCircuitPtr, ddPack);
-        if (envFlagEnabled("TDD_C_BELL_ORDER")) {
-            applyBellPairFriendlyOrder(*ddPack, static_cast<int>(evaluationCircuitPtr->getNqubits()), static_cast<int>(evaluationCircuitPtr->getNops()));
-        }
-        const auto stats = contractWithStats(&tensorNetwork, ddPack, static_cast<int>(evaluationCircuitPtr->getNqubits()));
+        applyBellPairFriendlyOrder(*ddPack, static_cast<int>(evaluationCircuitPtr->getNqubits()), static_cast<int>(evaluationCircuitPtr->getNops()));
+        const double perQubitScale = 2.0;
+        const auto stats = contractWithStats(&tensorNetwork, ddPack, static_cast<int>(evaluationCircuitPtr->getNqubits()), perQubitScale);
 
         const auto overlap = amplitudeForZeroState(stats.tdd.e, ddPack.get());
         const double dimension = std::ldexp(1.0, static_cast<int>(originalCircuit.getNqubits()));
-        const double traceReal = dd::CTEntry::val(overlap.r) * dimension;
-        const double traceImag = dd::CTEntry::val(overlap.i) * dimension;
-        const double fidelity = squaredMagnitude(overlap);
+        const double totalInitScale = std::pow(perQubitScale, static_cast<int>(evaluationCircuitPtr->getNqubits()));
+        const double overlapReal = dd::CTEntry::val(overlap.r) / totalInitScale;
+        const double overlapImag = dd::CTEntry::val(overlap.i) / totalInitScale;
+        const double traceReal = overlapReal * dimension;
+        const double traceImag = overlapImag * dimension;
+        const double fidelity = overlapReal * overlapReal + overlapImag * overlapImag;
 
         std::cout << std::setprecision(17);
         std::cout << "FIDELITY_BEGIN\n";
