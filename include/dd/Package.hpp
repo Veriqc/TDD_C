@@ -44,12 +44,12 @@
 
 #include <numeric>
 
-#include <xtensor/xarray.hpp>
-#include <xtensor/xshape.hpp>
-#include <xtensor/xio.hpp>
-#include <xtensor/xslice.hpp>
-#include <xtensor/xfixed.hpp>
-#include <xtensor/xview.hpp>
+#include <xtensor/containers/xarray.hpp>
+#include <xtensor/core/xshape.hpp>
+#include <xtensor/io/xio.hpp>
+#include <xtensor/views/xslice.hpp>
+#include <xtensor/containers/xfixed.hpp>
+#include <xtensor/views/xview.hpp>
 
 namespace dd {
 

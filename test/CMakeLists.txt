@@ -12,6 +12,7 @@ set(TEST_SOURCES
     # test_io.cpp
     # test_core.cpp
     test_data.cpp
+    test_fidelity.cpp
     # Add new test files here
 )
 

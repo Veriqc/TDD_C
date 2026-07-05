@@ -1,8 +1,8 @@
 #ifndef TENSOR_HPP
 #define TENSOR_HPP
 
-#include <xtensor/xarray.hpp>
-#include <xtensor/xtensor.hpp>
+#include <xtensor/containers/xarray.hpp>
+#include <xtensor/containers/xtensor.hpp>
 #include <complex>
 #include "Tdd.hpp"
 #include "Package.hpp"
@@ -60,6 +60,14 @@ namespace dd {
 			Tensor(const xt::xarray<std::complex<double>>& data_ ,
 			const std::vector<Index>& index_set_ = std::vector<Index>(),
 			const std::string& name_ = "") : data(xarray_convert(data_)), index_set(index_set_), name(name_) {}
+
+			const std::string& getName() const {
+				return name;
+			}
+
+			const std::vector<Index>& getIndexSet() const {
+				return index_set;
+			}
 			TDD to_tdd(std::shared_ptr<Package<>>& ddpackage, const bool show = false) {
 				
 				if (this->data.dimension() != this->index_set.size()) {
@@ -127,9 +135,11 @@ namespace dd {
 						dd_temp = ddpackage->cont(dd_temp, this->tensors[i].to_tdd(ddpackage));
 						// dd_temp = this->tensors[i].to_tdd(ddpackage);
 					}
+					catch(const std::exception& exception){
+						std::clog << exception.what() << std::endl;
+					}
 					catch(...){
-						std::exception_ptr p = std::current_exception();
-						std::clog <<(p ? p.__cxa_exception_type()->name() : "null") << std::endl;
+						std::clog << "unknown exception" << std::endl;
 					}
 				}
 				return dd_temp;

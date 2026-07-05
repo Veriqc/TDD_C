@@ -1,8 +1,8 @@
 #ifndef xgate
 #define xgate
 #include "Complex.hpp"
-#include <xtensor/xview.hpp>
-#include <xtensor/xarray.hpp>
+#include <xtensor/views/xview.hpp>
+#include <xtensor/containers/xarray.hpp>
 #include <set>
 namespace xgate{
 	std::set<std::string> singleGate = {"X","Y","Z","S","Sdag"};

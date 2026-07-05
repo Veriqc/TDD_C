@@ -14,8 +14,8 @@
 #include "dd/Package.hpp"
 #include "QuantumComputation.hpp"
 
-#include <xtensor/xarray.hpp>
-#include <xtensor/xio.hpp>
+#include <xtensor/containers/xarray.hpp>
+#include <xtensor/io/xio.hpp>
 
 
 #ifndef gate
@@ -711,7 +711,7 @@ xt::xarray<dd::ComplexValue> getOpData(const std::unique_ptr<qc::Operation>& op)
         {"swap", xgate::SWAPmat},
     };
 
-    const std::string& gateName = op->getName(); // Use reference to avoid copying
+	const auto gateName = qc::toString(op->getType());
     const auto& parameters = op->getParameter(); // Avoid multiple calls
     size_t Npara = parameters.size();
 
@@ -797,7 +797,7 @@ dd::TensorNetwork cir_2_tn(std::shared_ptr<qc::QuantumComputation>& QC, std::sha
 		auto data = getOpData(op);
 
 		std::string prefix(op->getControls().size(), 'c');
-		std::string gateName = prefix + op->getName();
+		std::string gateName = prefix + qc::toString(op->getType());
 		tn.add_ts(dd::Tensor(data,indexSet,gateName));
 	}
 	return tn;
